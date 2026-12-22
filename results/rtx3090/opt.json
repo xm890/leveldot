@@ -1,0 +1,79 @@
+{
+  "model": "LLaMA-2-7B",
+  "mode": "opt",
+  "device": "NVIDIA GeForce RTX 3090, 50, 1950 MHz, 235.30 W, 10874 MiB, 79 %",
+  "gpu_index": 2,
+  "torch": "2.2.1+cu121",
+  "transformers": "4.40.1",
+  "triton": "2.2.0",
+  "cuda": "12.1",
+  "input_sha256": "8e2fe8e70b134c1a8d429157a16f45fea03e63d75a739166de4db2170b209a47",
+  "batch": 1,
+  "prefill": 2048,
+  "prompt": 512,
+  "steps": 128,
+  "seed": 0,
+  "start": "2026-12-21 06:00:43 EST",
+  "timing": "wall ms, GPU synchronized before and after request, identical teacher-forced IDs",
+  "graph": {
+    "prefill_ms": [
+      362.90094070136547,
+      359.19337160885334,
+      357.20743611454964,
+      363.55311796069145,
+      359.2678848654032,
+      359.4094952568412,
+      362.7823730930686
+    ],
+    "prefill_median_ms": 359.4094952568412,
+    "prefill_tokens_s": 5698.235653280274,
+    "prefill_replay_max_abs_delta": 0.0,
+    "prefill_gpu": "NVIDIA GeForce RTX 3090, 62, 1890 MHz, 338.73 W, 12570 MiB, 100 %",
+    "decode_ms_per_token": [
+      14.651667734142393,
+      14.661365741631016,
+      14.7348628815962,
+      14.77809390053153,
+      14.805873041041195
+    ],
+    "decode_median_ms": 14.7348628815962,
+    "decode_tokens_s": 67.86625759843324,
+    "decode_gpu": [
+      "NVIDIA GeForce RTX 3090, 63, 1890 MHz, 340.92 W, 11446 MiB, 100 %",
+      "NVIDIA GeForce RTX 3090, 65, 1890 MHz, 346.69 W, 11446 MiB, 100 %",
+      "NVIDIA GeForce RTX 3090, 66, 1875 MHz, 342.19 W, 11446 MiB, 83 %",
+      "NVIDIA GeForce RTX 3090, 66, 1875 MHz, 345.57 W, 11446 MiB, 100 %",
+      "NVIDIA GeForce RTX 3090, 67, 1890 MHz, 345.96 W, 11446 MiB, 100 %"
+    ]
+  },
+  "eager": {
+    "prefill_ms": [
+      365.8177787438035,
+      359.9726604297757,
+      358.9565819129348,
+      363.8547360897064,
+      359.2919856309891,
+      360.1538632065058,
+      364.40189741551876
+    ],
+    "prefill_median_ms": 360.1538632065058,
+    "prefill_tokens_s": 5686.458509055929,
+    "prefill_replay_max_abs_delta": 0.0,
+    "prefill_gpu": "NVIDIA GeForce RTX 3090, 59, 1920 MHz, 334.33 W, 12570 MiB, 62 %",
+    "decode_ms_per_token": [
+      96.01217357703717,
+      96.11424867762253,
+      97.56242774892598
+    ],
+    "decode_median_ms": 96.11424867762253,
+    "decode_tokens_s": 10.404284627496876,
+    "decode_gpu": [
+      "NVIDIA GeForce RTX 3090, 50, 1695 MHz, 151.23 W, 11446 MiB, 18 %",
+      "NVIDIA GeForce RTX 3090, 47, 1695 MHz, 149.69 W, 11446 MiB, 18 %",
+      "NVIDIA GeForce RTX 3090, 46, 1695 MHz, 148.42 W, 11446 MiB, 14 %"
+    ]
+  },
+  "first3_graph_eager_logit_delta": 0.0,
+  "nll_teacher_forced": 1.0997169017791748,
+  "end": "2026-12-21 06:01:49 EST"
+}

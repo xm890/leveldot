@@ -1,0 +1,50 @@
+{
+  "block": 256,
+  "seed": 2026,
+  "layer": 0,
+  "tokens": 16,
+  "checks": [
+    {
+      "projection": "self_attn.q_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 1.4588233909762494e-07,
+      "bf16_relative_l2": 0.0008575310930609703
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 1.5179480783444887e-07,
+      "bf16_relative_l2": 0.0010432421695441008
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 3.700450861288118e-07,
+      "bf16_relative_l2": 0.0037467721849679947
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 3.595106932152703e-07,
+      "bf16_relative_l2": 0.002309113508090377
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 2.3173666363618395e-07,
+      "bf16_relative_l2": 0.002539820969104767
+    },
+    {
+      "projection": "mlp.up_proj",
+      "input_width": 4096,
+      "fp32_relative_l2": 2.7327595830684004e-07,
+      "bf16_relative_l2": 0.002965259598568082
+    },
+    {
+      "projection": "mlp.down_proj",
+      "input_width": 11008,
+      "fp32_relative_l2": 3.5883854820895067e-07,
+      "bf16_relative_l2": 0.0023230407387018204
+    }
+  ]
+}

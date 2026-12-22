@@ -1,0 +1,7 @@
+# Linux, CPython 3.10. Install the CUDA 12.1 build of torch first (see README).
+torch==2.2.1
+triton==2.2.0
+numpy==1.26.4
+transformers==4.40.1
+accelerate==0.28.0
+safetensors==0.8.0

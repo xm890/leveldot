@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="530" viewBox="0 0 1080 530" role="img" aria-labelledby="title desc">
+<title id="title">LLaMA-2-7B downstream scores, BF16 and W4A4</title>
+<desc id="desc">Paired bars share a 0 to 100 percent scale. Change is W4A4 minus BF16 in percentage points. GSM8K uses strict numeric answer matching.</desc>
+<rect width="1080" height="530" rx="16" fill="#F6F8FC"/>
+<g font-family="Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="39" font-size="22" fill="#162942" font-weight="700" text-anchor="start">LLaMA-2-7B   /   Downstream evaluation</text>
+<text x="1052" y="38" font-size="16" fill="#445773" font-weight="500" text-anchor="end">32,056 paired questions    ·    RTX 3090</text>
+<rect x="16" y="60" width="1048" height="420" rx="10" fill="white" stroke="#DFE6F0"/>
+<text x="32" y="92" font-size="15" fill="#162942" font-weight="700" text-anchor="start">Task</text>
+<text x="241" y="92" font-size="15" fill="#162942" font-weight="700" text-anchor="end">Questions</text>
+<text x="788" y="92" font-size="15" fill="#637797" font-weight="700" text-anchor="end">BF16</text>
+<text x="902" y="92" font-size="15" fill="#008879" font-weight="700" text-anchor="end">W4A4</text>
+<text x="1044" y="92" font-size="15" fill="#162942" font-weight="700" text-anchor="end">Change (pp)</text>
+<text x="280" y="92" font-size="13" fill="#5E7086" font-weight="400" text-anchor="middle">0%</text>
+<path d="M280 106L280 468" stroke="#E1E7EF"/>
+<text x="382" y="92" font-size="13" fill="#5E7086" font-weight="400" text-anchor="middle">25%</text>
+<path d="M382 106L382 468" stroke="#E1E7EF"/>
+<text x="484" y="92" font-size="13" fill="#5E7086" font-weight="400" text-anchor="middle">50%</text>
+<path d="M484 106L484 468" stroke="#E1E7EF"/>
+<text x="586" y="92" font-size="13" fill="#5E7086" font-weight="400" text-anchor="middle">75%</text>
+<path d="M586 106L586 468" stroke="#E1E7EF"/>
+<text x="688" y="92" font-size="13" fill="#5E7086" font-weight="400" text-anchor="middle">100%</text>
+<path d="M688 106L688 468" stroke="#E1E7EF"/>
+<path d="M32 106L1046 106" stroke="#E1E7EF"/>
+<path d="M32 409L1046 409" stroke="#E1E7EF"/>
+<text x="32" y="138" font-size="17" fill="#162942" font-weight="600" text-anchor="start">PIQA</text>
+<text x="241" y="138" font-size="16" fill="#445773" font-weight="400" text-anchor="end">1,838</text>
+<rect x="280" y="121" width="318.10" height="9" rx="3" fill="#637797"/>
+<text x="788" y="138" font-size="17" fill="#637797" font-weight="600" text-anchor="end">77.97%</text>
+<rect x="280" y="134" width="314.55" height="9" rx="3" fill="#008879"/>
+<text x="902" y="138" font-size="17" fill="#008879" font-weight="600" text-anchor="end">77.09%</text>
+<text x="1044" y="138" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-0.87</text>
+<text x="32" y="188" font-size="17" fill="#162942" font-weight="600" text-anchor="start">ARC-Easy</text>
+<text x="241" y="188" font-size="16" fill="#445773" font-weight="400" text-anchor="end">2,376</text>
+<rect x="280" y="171" width="311.32" height="9" rx="3" fill="#637797"/>
+<text x="788" y="188" font-size="17" fill="#637797" font-weight="600" text-anchor="end">76.30%</text>
+<rect x="280" y="184" width="302.39" height="9" rx="3" fill="#008879"/>
+<text x="902" y="188" font-size="17" fill="#008879" font-weight="600" text-anchor="end">74.12%</text>
+<text x="1044" y="188" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-2.19</text>
+<text x="32" y="238" font-size="17" fill="#162942" font-weight="600" text-anchor="start">ARC-Challenge</text>
+<text x="241" y="238" font-size="16" fill="#445773" font-weight="400" text-anchor="end">1,172</text>
+<rect x="280" y="221" width="176.50" height="9" rx="3" fill="#637797"/>
+<text x="788" y="238" font-size="17" fill="#637797" font-weight="600" text-anchor="end">43.26%</text>
+<rect x="280" y="234" width="161.88" height="9" rx="3" fill="#008879"/>
+<text x="902" y="238" font-size="17" fill="#008879" font-weight="600" text-anchor="end">39.68%</text>
+<text x="1044" y="238" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-3.58</text>
+<text x="32" y="288" font-size="17" fill="#162942" font-weight="600" text-anchor="start">WinoGrande</text>
+<text x="241" y="288" font-size="16" fill="#445773" font-weight="400" text-anchor="end">1,267</text>
+<rect x="280" y="271" width="281.45" height="9" rx="3" fill="#637797"/>
+<text x="788" y="288" font-size="17" fill="#637797" font-weight="600" text-anchor="end">68.98%</text>
+<rect x="280" y="284" width="271.14" height="9" rx="3" fill="#008879"/>
+<text x="902" y="288" font-size="17" fill="#008879" font-weight="600" text-anchor="end">66.46%</text>
+<text x="1044" y="288" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-2.53</text>
+<text x="32" y="338" font-size="17" fill="#162942" font-weight="600" text-anchor="start">HellaSwag</text>
+<text x="241" y="338" font-size="16" fill="#445773" font-weight="400" text-anchor="end">10,042</text>
+<rect x="280" y="321" width="233.38" height="9" rx="3" fill="#637797"/>
+<text x="788" y="338" font-size="17" fill="#637797" font-weight="600" text-anchor="end">57.20%</text>
+<rect x="280" y="334" width="219.56" height="9" rx="3" fill="#008879"/>
+<text x="902" y="338" font-size="17" fill="#008879" font-weight="600" text-anchor="end">53.81%</text>
+<text x="1044" y="338" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-3.39</text>
+<text x="32" y="388" font-size="17" fill="#162942" font-weight="600" text-anchor="start">MMLU</text>
+<text x="241" y="388" font-size="16" fill="#445773" font-weight="400" text-anchor="end">14,042</text>
+<rect x="280" y="371" width="166.14" height="9" rx="3" fill="#637797"/>
+<text x="788" y="388" font-size="17" fill="#637797" font-weight="600" text-anchor="end">40.72%</text>
+<rect x="280" y="384" width="131.42" height="9" rx="3" fill="#008879"/>
+<text x="902" y="388" font-size="17" fill="#008879" font-weight="600" text-anchor="end">32.21%</text>
+<text x="1044" y="388" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-8.51</text>
+<text x="32" y="449" font-size="17" fill="#162942" font-weight="600" text-anchor="start">GSM8K</text>
+<text x="241" y="449" font-size="16" fill="#445773" font-weight="400" text-anchor="end">1,319</text>
+<rect x="280" y="432" width="63.72" height="9" rx="3" fill="#637797"/>
+<text x="788" y="449" font-size="17" fill="#637797" font-weight="600" text-anchor="end">15.62%</text>
+<rect x="280" y="445" width="31.55" height="9" rx="3" fill="#008879"/>
+<text x="902" y="449" font-size="17" fill="#008879" font-weight="600" text-anchor="end">7.73%</text>
+<text x="1044" y="449" font-size="17" fill="#162942" font-weight="600" text-anchor="end">-7.88</text>
+<text x="28" y="511" font-size="15" fill="#445773" font-weight="500" text-anchor="start">0-shot accuracy on the first six tasks     ·     4-shot strict match on GSM8K</text>
+<text x="1052" y="511" font-size="15" fill="#445773" font-weight="500" text-anchor="end">Change = W4A4 − BF16</text>
+</g>
+</svg>

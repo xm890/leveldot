@@ -1,0 +1,35 @@
+{
+  "block": 31,
+  "input_sha256": "b1368a478f80a869bddce2ec0b757e72c8764c20b0402a51c159cdc3dae0d5fd",
+  "tokens": 262144,
+  "variants": {
+    "neither": {
+      "mse": 0.7361268997192383,
+      "median_token_mse": 0.4362853169441223,
+      "p99_token_mse": 1.651025414466858,
+      "top_0_1_pct_error_share": 0.29390355944633484,
+      "mean_token_cosine": 0.9312784671783447
+    },
+    "clip_only": {
+      "mse": 0.6655498743057251,
+      "median_token_mse": 0.4328007996082306,
+      "p99_token_mse": 1.6436036825180054,
+      "top_0_1_pct_error_share": 0.23089514672756195,
+      "mean_token_cosine": 0.9318864941596985
+    },
+    "scale_only": {
+      "mse": 5.420156478881836,
+      "median_token_mse": 0.4398849904537201,
+      "p99_token_mse": 1.6599671840667725,
+      "top_0_1_pct_error_share": 0.75245201587677,
+      "mean_token_cosine": 0.9294260740280151
+    },
+    "both": {
+      "mse": 2.9394474029541016,
+      "median_token_mse": 0.4310259222984314,
+      "p99_token_mse": 1.6473146677017212,
+      "top_0_1_pct_error_share": 0.6948471665382385,
+      "mean_token_cosine": 0.930618405342102
+    }
+  }
+}

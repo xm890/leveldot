@@ -1,0 +1,8 @@
+{
+  "factor_relative_error": 2.2988592718320433e-06,
+  "identity_matches_nearest": true,
+  "reference_code_match": 1.0,
+  "nearest_mse": 12.942840576171875,
+  "blocked_mse": 9.259589195251465,
+  "reference_mse": 9.259589195251465
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "boolq",
+    "config": "boolq",
+    "split": "train",
+    "file": "boolq-train.parquet",
+    "url": "https://huggingface.co/datasets/aps/super_glue/resolve/main/boolq/train-00000-of-00001.parquet",
+    "sha256": "41e2ce07ac0d3bcd411bd4b6326bab2cff5fa67bacdbbcea74bb9e001ec635d3",
+    "bytes": 3846588
+  },
+  {
+    "name": "boolq",
+    "config": "boolq",
+    "split": "validation",
+    "file": "boolq-validation.parquet",
+    "url": "https://huggingface.co/datasets/aps/super_glue/resolve/main/boolq/validation-00000-of-00001.parquet",
+    "sha256": "f46438b8cce048184552a2bfcdb8252eadb3a2602f0c22334caccd9b6ea547d6",
+    "bytes": 1313731
+  },
+  {
+    "name": "arc",
+    "config": "ARC-Challenge",
+    "split": "test",
+    "file": "arc-ARC-Challenge-test.parquet",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/refs%2Fconvert%2Fparquet/ARC-Challenge/test/0000.parquet",
+    "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+    "bytes": 203808
+  },
+  {
+    "name": "arc",
+    "config": "ARC-Easy",
+    "split": "test",
+    "file": "arc-ARC-Easy-test.parquet",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/refs%2Fconvert%2Fparquet/ARC-Easy/test/0000.parquet",
+    "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+    "bytes": 346257
+  },
+  {
+    "name": "winogrande",
+    "config": "winogrande_xl",
+    "split": "validation",
+    "file": "winogrande-winogrande_xl-validation.parquet",
+    "url": "https://huggingface.co/datasets/allenai/winogrande/resolve/refs%2Fconvert%2Fparquet/winogrande_xl/validation/0000.parquet",
+    "sha256": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+    "bytes": 85928
+  },
+  {
+    "name": "arc",
+    "config": "ARC-Challenge",
+    "split": "train",
+    "file": "arc-ARC-Challenge-train.parquet",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/refs%2Fconvert%2Fparquet/ARC-Challenge/train/0000.parquet",
+    "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+    "bytes": 189909
+  },
+  {
+    "name": "arc",
+    "config": "ARC-Easy",
+    "split": "train",
+    "file": "arc-ARC-Easy-train.parquet",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/refs%2Fconvert%2Fparquet/ARC-Easy/train/0000.parquet",
+    "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+    "bytes": 330598
+  },
+  {
+    "name": "winogrande",
+    "config": "winogrande_xl",
+    "split": "train",
+    "file": "winogrande-winogrande_xl-train.parquet",
+    "url": "https://huggingface.co/datasets/allenai/winogrande/resolve/refs%2Fconvert%2Fparquet/winogrande_xl/train/0000.parquet",
+    "sha256": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+    "bytes": 2058506
+  },
+  {
+    "name": "piqa",
+    "config": "default",
+    "split": "train",
+    "file": "piqa-default-train.parquet",
+    "sha256": "3114602b31fa724309a6c493cc86368c4eab7ab6e79e285056fd5ce3b60ddf02",
+    "url": "https://huggingface.co/datasets/baber/piqa/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet"
+  },
+  {
+    "name": "piqa",
+    "config": "default",
+    "split": "validation",
+    "file": "piqa-default-validation.parquet",
+    "sha256": "2b17ee1215b1ceb2ddabf4c90a05c5a8b833bef9d207960f57d111c43a2080f3",
+    "url": "https://huggingface.co/datasets/baber/piqa/resolve/refs%2Fconvert%2Fparquet/default/validation/0000.parquet"
+  },
+  {
+    "name": "hellaswag",
+    "config": "data",
+    "split": "train",
+    "file": "hellaswag-train.parquet",
+    "url": "https://huggingface.co/datasets/Rowan/hellaswag/resolve/main/data/train-00000-of-00001.parquet",
+    "sha256": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+    "bytes": 24365524
+  },
+  {
+    "name": "hellaswag",
+    "config": "data",
+    "split": "validation",
+    "file": "hellaswag-validation.parquet",
+    "url": "https://huggingface.co/datasets/Rowan/hellaswag/resolve/main/data/validation-00000-of-00001.parquet",
+    "sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+    "bytes": 6315951
+  },
+  {
+    "name": "mmlu",
+    "config": "all",
+    "split": "test",
+    "file": "mmlu-test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/main/all/test-00000-of-00001.parquet",
+    "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "bytes": 3504718
+  },
+  {
+    "name": "mmlu",
+    "config": "all",
+    "split": "dev",
+    "file": "mmlu-dev.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/main/all/dev-00000-of-00001.parquet",
+    "sha256": "2b19bde1ed8ca6b482fb283abc90e8e0d9d228947029c0b91795d64b28b3bc3f",
+    "bytes": 76504
+  },
+  {
+    "name": "gsm8k",
+    "config": "main",
+    "split": "train",
+    "file": "train.jsonl",
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
+    "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  {
+    "name": "gsm8k",
+    "config": "main",
+    "split": "test",
+    "file": "test.jsonl",
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  }
+]

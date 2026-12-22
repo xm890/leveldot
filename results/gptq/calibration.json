@@ -1,0 +1,1649 @@
+{
+  "mode": "w4a4hg",
+  "seed": 2026,
+  "block": 256,
+  "group": 128,
+  "damp": 0.01,
+  "calibration_shape": [
+    128,
+    2048
+  ],
+  "input_sha256": "12e74f89a243d6f450fe6a33f6c358ca86d753b591daa317054332461cf435fd",
+  "batch": 4,
+  "static_group_scales": true,
+  "act_order": false,
+  "layers": [
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2669090,
+        "before_nmse": 0.00017446195124648511,
+        "after_nmse": 1.1732988696167013e-06
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2617137,
+        "before_nmse": 0.0002222506736870855,
+        "after_nmse": 2.1827131604368333e-06
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2574791,
+        "before_nmse": 0.0241519957780838,
+        "after_nmse": 0.0003627053811214864
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2760243,
+        "before_nmse": 0.000883461267221719,
+        "after_nmse": 2.3495967980124988e-05
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 9680058,
+        "before_nmse": 0.004154928959906101,
+        "after_nmse": 0.0012205634266138077
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 9674612,
+        "before_nmse": 0.005877259187400341,
+        "after_nmse": 0.0017349690897390246
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 11317928,
+        "before_nmse": 0.004021555185317993,
+        "after_nmse": 0.0007169594173319638
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 3727797,
+        "before_nmse": 0.0008843644172884524,
+        "after_nmse": 2.563109592301771e-05
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 3727334,
+        "before_nmse": 0.0008076908998191357,
+        "after_nmse": 2.3016638806439005e-05
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 3702441,
+        "before_nmse": 0.02998262457549572,
+        "after_nmse": 0.0010184311540797353
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 4429067,
+        "before_nmse": 0.004407996311783791,
+        "after_nmse": 0.0008010363089852035
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 10117006,
+        "before_nmse": 0.0037916903384029865,
+        "after_nmse": 0.0014175227843225002
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 10118127,
+        "before_nmse": 0.00683749932795763,
+        "after_nmse": 0.002564223948866129
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 1371285,
+        "before_nmse": 0.004745226353406906,
+        "after_nmse": 2.251646492368309e-06
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 3184266,
+        "before_nmse": 0.0009634767775423825,
+        "after_nmse": 0.00013976871559862047
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 3187661,
+        "before_nmse": 0.0008344082743860781,
+        "after_nmse": 0.00011460104724392295
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 3165210,
+        "before_nmse": 0.014731219969689846,
+        "after_nmse": 0.002312409458681941
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3841820,
+        "before_nmse": 0.007629487197846174,
+        "after_nmse": 0.0027446202002465725
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 8911182,
+        "before_nmse": 0.006151038687676191,
+        "after_nmse": 0.0029832853469997644
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 8916383,
+        "before_nmse": 0.008288715034723282,
+        "after_nmse": 0.004022508859634399
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7333537,
+        "before_nmse": 0.009626208804547787,
+        "after_nmse": 0.005334123969078064
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2800530,
+        "before_nmse": 0.0017301898915320635,
+        "after_nmse": 0.000489288941025734
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2798069,
+        "before_nmse": 0.0013224390568211675,
+        "after_nmse": 0.00037573030567727983
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2791525,
+        "before_nmse": 0.012258021160960197,
+        "after_nmse": 0.003635413246229291
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3431575,
+        "before_nmse": 0.006348103750497103,
+        "after_nmse": 0.0022134308237582445
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 7565352,
+        "before_nmse": 0.006918463855981827,
+        "after_nmse": 0.00373810064047575
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 7568123,
+        "before_nmse": 0.009605774655938148,
+        "after_nmse": 0.005208536516875029
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6953581,
+        "before_nmse": 0.009994019754230976,
+        "after_nmse": 0.005704186856746674
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2619387,
+        "before_nmse": 0.0018300381489098072,
+        "after_nmse": 0.0005040592513978481
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2622319,
+        "before_nmse": 0.001274735084734857,
+        "after_nmse": 0.000345297041349113
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2606595,
+        "before_nmse": 0.013440290465950966,
+        "after_nmse": 0.0038426783867180347
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3396401,
+        "before_nmse": 0.007549770642071962,
+        "after_nmse": 0.0029911957681179047
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6962362,
+        "before_nmse": 0.005838009063154459,
+        "after_nmse": 0.003134917002171278
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6966253,
+        "before_nmse": 0.009376341477036476,
+        "after_nmse": 0.005053661298006773
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6937609,
+        "before_nmse": 0.009842470288276672,
+        "after_nmse": 0.005409576464444399
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2572419,
+        "before_nmse": 0.001997187500819564,
+        "after_nmse": 0.0006011371733620763
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2578246,
+        "before_nmse": 0.0013678631512448192,
+        "after_nmse": 0.0004087998531758785
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2572366,
+        "before_nmse": 0.013435551896691322,
+        "after_nmse": 0.004260384943336248
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3428749,
+        "before_nmse": 0.009493953548371792,
+        "after_nmse": 0.003036403562873602
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 7001733,
+        "before_nmse": 0.005286182276904583,
+        "after_nmse": 0.002816640306264162
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6998976,
+        "before_nmse": 0.009088844992220402,
+        "after_nmse": 0.0048819188959896564
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6763240,
+        "before_nmse": 0.010454723611474037,
+        "after_nmse": 0.006104552652686834
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2579499,
+        "before_nmse": 0.0023503191769123077,
+        "after_nmse": 0.0008028395823203027
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2580889,
+        "before_nmse": 0.001804268336854875,
+        "after_nmse": 0.0006146813393570483
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2577403,
+        "before_nmse": 0.011585076339542866,
+        "after_nmse": 0.004082131199538708
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3298183,
+        "before_nmse": 0.009007888846099377,
+        "after_nmse": 0.0032411464489996433
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6775205,
+        "before_nmse": 0.004806037992238998,
+        "after_nmse": 0.002616096520796418
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6768267,
+        "before_nmse": 0.00910507794469595,
+        "after_nmse": 0.004998659249395132
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6946935,
+        "before_nmse": 0.01063591055572033,
+        "after_nmse": 0.0060173626989126205
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2587837,
+        "before_nmse": 0.0025385378394275904,
+        "after_nmse": 0.0008816226618364453
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2590854,
+        "before_nmse": 0.0019223273266106844,
+        "after_nmse": 0.0006659001810476184
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2587696,
+        "before_nmse": 0.011581438593566418,
+        "after_nmse": 0.004203343763947487
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3129215,
+        "before_nmse": 0.009834674187004566,
+        "after_nmse": 0.00375937158241868
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6693202,
+        "before_nmse": 0.004502419847995043,
+        "after_nmse": 0.0024149734526872635
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6690492,
+        "before_nmse": 0.00890252087265253,
+        "after_nmse": 0.004802432842552662
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7034533,
+        "before_nmse": 0.010731005109846592,
+        "after_nmse": 0.006054894533008337
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2576816,
+        "before_nmse": 0.0027266398537904024,
+        "after_nmse": 0.0009351414046250284
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2577090,
+        "before_nmse": 0.0018893962260335684,
+        "after_nmse": 0.0006423854501917958
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2576892,
+        "before_nmse": 0.011482498608529568,
+        "after_nmse": 0.004009541589766741
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3410658,
+        "before_nmse": 0.011871973983943462,
+        "after_nmse": 0.004300019238144159
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6655746,
+        "before_nmse": 0.0045844027772545815,
+        "after_nmse": 0.00246706185862422
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6656474,
+        "before_nmse": 0.008420185185968876,
+        "after_nmse": 0.00456941407173872
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6886769,
+        "before_nmse": 0.010852917097508907,
+        "after_nmse": 0.006318810861557722
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2542409,
+        "before_nmse": 0.002871972043067217,
+        "after_nmse": 0.0010596159845590591
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2542586,
+        "before_nmse": 0.001944983727298677,
+        "after_nmse": 0.0007056509493850172
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2540945,
+        "before_nmse": 0.011247302405536175,
+        "after_nmse": 0.0042713540606200695
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3268742,
+        "before_nmse": 0.012513391673564911,
+        "after_nmse": 0.005072948522865772
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6605436,
+        "before_nmse": 0.004488785285502672,
+        "after_nmse": 0.0024547488428652287
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6605809,
+        "before_nmse": 0.008221941068768501,
+        "after_nmse": 0.004527653567492962
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6766779,
+        "before_nmse": 0.011021305806934834,
+        "after_nmse": 0.006557372864335775
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2529014,
+        "before_nmse": 0.0029516166541725397,
+        "after_nmse": 0.0011023804545402527
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2531829,
+        "before_nmse": 0.0019859226886183023,
+        "after_nmse": 0.0007341132732108235
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2529962,
+        "before_nmse": 0.010988141410052776,
+        "after_nmse": 0.0042526209726929665
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3243053,
+        "before_nmse": 0.013383246026933193,
+        "after_nmse": 0.005183868110179901
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6580921,
+        "before_nmse": 0.004413777031004429,
+        "after_nmse": 0.00242800684645772
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6584478,
+        "before_nmse": 0.007949665188789368,
+        "after_nmse": 0.004403260070830584
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6764428,
+        "before_nmse": 0.010726907290518284,
+        "after_nmse": 0.006403734907507896
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2535708,
+        "before_nmse": 0.0030712864827364683,
+        "after_nmse": 0.0012284629046916962
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2536611,
+        "before_nmse": 0.0020799217745661736,
+        "after_nmse": 0.0008234044653363526
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2531543,
+        "before_nmse": 0.011165076866745949,
+        "after_nmse": 0.00459473580121994
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3226676,
+        "before_nmse": 0.013556921854615211,
+        "after_nmse": 0.005120160058140755
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6448012,
+        "before_nmse": 0.0043580117635428905,
+        "after_nmse": 0.002466414123773575
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6445038,
+        "before_nmse": 0.008179415948688984,
+        "after_nmse": 0.004656276665627956
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6746895,
+        "before_nmse": 0.010954491794109344,
+        "after_nmse": 0.006543493364006281
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2504300,
+        "before_nmse": 0.0031750816851854324,
+        "after_nmse": 0.0012989940587431192
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2504319,
+        "before_nmse": 0.0022461535409092903,
+        "after_nmse": 0.0008975917589850724
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2502641,
+        "before_nmse": 0.011308266781270504,
+        "after_nmse": 0.004703476093709469
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3207026,
+        "before_nmse": 0.013192089274525642,
+        "after_nmse": 0.005314103793352842
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6488936,
+        "before_nmse": 0.004615234211087227,
+        "after_nmse": 0.002627927577123046
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6488261,
+        "before_nmse": 0.00824209488928318,
+        "after_nmse": 0.004725053906440735
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6762107,
+        "before_nmse": 0.011129950173199177,
+        "after_nmse": 0.006731744389981031
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2476196,
+        "before_nmse": 0.00316920829936862,
+        "after_nmse": 0.0013532282318919897
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2479366,
+        "before_nmse": 0.002194106811657548,
+        "after_nmse": 0.0009461995214223862
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2478925,
+        "before_nmse": 0.011968868784606457,
+        "after_nmse": 0.0052909450605511665
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3132216,
+        "before_nmse": 0.012806849554181099,
+        "after_nmse": 0.005064775235950947
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6464711,
+        "before_nmse": 0.00449518533423543,
+        "after_nmse": 0.002522334922105074
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6462343,
+        "before_nmse": 0.008125748485326767,
+        "after_nmse": 0.004592256620526314
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6964871,
+        "before_nmse": 0.011278967373073101,
+        "after_nmse": 0.0065605128183960915
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2500205,
+        "before_nmse": 0.003195757744833827,
+        "after_nmse": 0.0013474273728206754
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2506959,
+        "before_nmse": 0.002115807728841901,
+        "after_nmse": 0.000881964573636651
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2502417,
+        "before_nmse": 0.012238727882504463,
+        "after_nmse": 0.0052666570991277695
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3085118,
+        "before_nmse": 0.013936608098447323,
+        "after_nmse": 0.005777321290224791
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6473352,
+        "before_nmse": 0.0046123117208480835,
+        "after_nmse": 0.0026386985555291176
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6467253,
+        "before_nmse": 0.008169544860720634,
+        "after_nmse": 0.0047026341781020164
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6917681,
+        "before_nmse": 0.011550094932317734,
+        "after_nmse": 0.006759604439139366
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2490701,
+        "before_nmse": 0.002945840358734131,
+        "after_nmse": 0.001232991344295442
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2490459,
+        "before_nmse": 0.0021259363275021315,
+        "after_nmse": 0.0008730670087970793
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2487444,
+        "before_nmse": 0.012057093903422356,
+        "after_nmse": 0.005118936765938997
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3118887,
+        "before_nmse": 0.01253676600754261,
+        "after_nmse": 0.005406347569078207
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6487861,
+        "before_nmse": 0.004671649541705847,
+        "after_nmse": 0.002636871999129653
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6487989,
+        "before_nmse": 0.008081241510808468,
+        "after_nmse": 0.004593025427311659
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7025463,
+        "before_nmse": 0.011636286973953247,
+        "after_nmse": 0.006535801570862532
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2502044,
+        "before_nmse": 0.0030033239163458347,
+        "after_nmse": 0.0012954873964190483
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2500450,
+        "before_nmse": 0.002064945176243782,
+        "after_nmse": 0.0008615261176601052
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2498241,
+        "before_nmse": 0.013152379542589188,
+        "after_nmse": 0.005787790287286043
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3355828,
+        "before_nmse": 0.010878470726311207,
+        "after_nmse": 0.0047150286845862865
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6649136,
+        "before_nmse": 0.004589959979057312,
+        "after_nmse": 0.002555489307269454
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6645353,
+        "before_nmse": 0.007852570153772831,
+        "after_nmse": 0.00440995255485177
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7236775,
+        "before_nmse": 0.011750414967536926,
+        "after_nmse": 0.00636956887319684
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2543242,
+        "before_nmse": 0.003049359191209078,
+        "after_nmse": 0.001347297802567482
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2544284,
+        "before_nmse": 0.0021820797119289637,
+        "after_nmse": 0.0009479650179855525
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2539369,
+        "before_nmse": 0.011958029121160507,
+        "after_nmse": 0.005433742422610521
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3069248,
+        "before_nmse": 0.011173883453011513,
+        "after_nmse": 0.0048530991189181805
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6600019,
+        "before_nmse": 0.004871685989201069,
+        "after_nmse": 0.002770935883745551
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6603094,
+        "before_nmse": 0.00843989197164774,
+        "after_nmse": 0.004835231229662895
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7055519,
+        "before_nmse": 0.01171329990029335,
+        "after_nmse": 0.006527707912027836
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2529016,
+        "before_nmse": 0.002996141090989113,
+        "after_nmse": 0.0013785853516310453
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2524597,
+        "before_nmse": 0.0022806369233876467,
+        "after_nmse": 0.0010435525327920914
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2521606,
+        "before_nmse": 0.012279046699404716,
+        "after_nmse": 0.005789277143776417
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3271084,
+        "before_nmse": 0.01085719745606184,
+        "after_nmse": 0.0049950797110795975
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6666857,
+        "before_nmse": 0.005299686919897795,
+        "after_nmse": 0.0030201561748981476
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6670571,
+        "before_nmse": 0.009017441421747208,
+        "after_nmse": 0.005172612611204386
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6977477,
+        "before_nmse": 0.011757784523069859,
+        "after_nmse": 0.00660409452393651
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2545284,
+        "before_nmse": 0.003090972313657403,
+        "after_nmse": 0.001440131920389831
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2538008,
+        "before_nmse": 0.0021421939600259066,
+        "after_nmse": 0.0009880330180749297
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2541792,
+        "before_nmse": 0.0120818130671978,
+        "after_nmse": 0.005727695766836405
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3172810,
+        "before_nmse": 0.010809692554175854,
+        "after_nmse": 0.005009091459214687
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6604823,
+        "before_nmse": 0.0058712526224553585,
+        "after_nmse": 0.0033910400234162807
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6606354,
+        "before_nmse": 0.00906322244554758,
+        "after_nmse": 0.005250409245491028
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6805153,
+        "before_nmse": 0.011429451406002045,
+        "after_nmse": 0.006695809308439493
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2529548,
+        "before_nmse": 0.003086566226556897,
+        "after_nmse": 0.0014579789713025093
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2527273,
+        "before_nmse": 0.002250824123620987,
+        "after_nmse": 0.001052473671734333
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2524635,
+        "before_nmse": 0.012745119631290436,
+        "after_nmse": 0.006166783627122641
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3151830,
+        "before_nmse": 0.00852140411734581,
+        "after_nmse": 0.003690914949402213
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6679493,
+        "before_nmse": 0.005727055016905069,
+        "after_nmse": 0.003251324174925685
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6672559,
+        "before_nmse": 0.008752400055527687,
+        "after_nmse": 0.004999521654099226
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7006829,
+        "before_nmse": 0.011308476328849792,
+        "after_nmse": 0.006120126228779554
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2528448,
+        "before_nmse": 0.0032898036297410727,
+        "after_nmse": 0.001567429513670504
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2526906,
+        "before_nmse": 0.002420704811811447,
+        "after_nmse": 0.0011461802059784532
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2528573,
+        "before_nmse": 0.013057306408882141,
+        "after_nmse": 0.0063346982933580875
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2983888,
+        "before_nmse": 0.00972234457731247,
+        "after_nmse": 0.004792050924152136
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6628127,
+        "before_nmse": 0.0061813583597540855,
+        "after_nmse": 0.003559340024366975
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6626714,
+        "before_nmse": 0.00915187131613493,
+        "after_nmse": 0.005286535248160362
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6780938,
+        "before_nmse": 0.011383986100554466,
+        "after_nmse": 0.006485478486865759
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2479556,
+        "before_nmse": 0.003201899118721485,
+        "after_nmse": 0.0015313340118154883
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2479193,
+        "before_nmse": 0.0024510277435183525,
+        "after_nmse": 0.0011561264982447028
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2476030,
+        "before_nmse": 0.012437202036380768,
+        "after_nmse": 0.00606108270585537
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2928536,
+        "before_nmse": 0.008130987174808979,
+        "after_nmse": 0.00377520639449358
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6614434,
+        "before_nmse": 0.006418393924832344,
+        "after_nmse": 0.0037048703525215387
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6609935,
+        "before_nmse": 0.009247000329196453,
+        "after_nmse": 0.005358485970646143
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6692115,
+        "before_nmse": 0.011285973712801933,
+        "after_nmse": 0.006640875246375799
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2446866,
+        "before_nmse": 0.003616750705987215,
+        "after_nmse": 0.001813939306885004
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2446599,
+        "before_nmse": 0.0027432607021182775,
+        "after_nmse": 0.0013705354649573565
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2438956,
+        "before_nmse": 0.012281198054552078,
+        "after_nmse": 0.006308659911155701
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2785313,
+        "before_nmse": 0.010382965207099915,
+        "after_nmse": 0.005366953555494547
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6493760,
+        "before_nmse": 0.006965238135308027,
+        "after_nmse": 0.004103456158190966
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6488968,
+        "before_nmse": 0.009677154012024403,
+        "after_nmse": 0.005727758631110191
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6439649,
+        "before_nmse": 0.011479710228741169,
+        "after_nmse": 0.006997551303356886
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2410764,
+        "before_nmse": 0.0035543739795684814,
+        "after_nmse": 0.0017633908428251743
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2408162,
+        "before_nmse": 0.0025064675137400627,
+        "after_nmse": 0.0012330127647146583
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2404606,
+        "before_nmse": 0.012894359417259693,
+        "after_nmse": 0.006512428633868694
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2965842,
+        "before_nmse": 0.00827893614768982,
+        "after_nmse": 0.003616725793108344
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6365781,
+        "before_nmse": 0.007076844573020935,
+        "after_nmse": 0.004241037182509899
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6359314,
+        "before_nmse": 0.009881976060569286,
+        "after_nmse": 0.005946516525000334
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6281278,
+        "before_nmse": 0.011592569760978222,
+        "after_nmse": 0.007307387422770262
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2340886,
+        "before_nmse": 0.0038894577883183956,
+        "after_nmse": 0.002073100535199046
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2340931,
+        "before_nmse": 0.0029739823658019304,
+        "after_nmse": 0.0015722742537036538
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2338430,
+        "before_nmse": 0.012368290685117245,
+        "after_nmse": 0.00669251661747694
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3153665,
+        "before_nmse": 0.009213910438120365,
+        "after_nmse": 0.002594470279291272
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6207577,
+        "before_nmse": 0.007102711126208305,
+        "after_nmse": 0.004244124051183462
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6211146,
+        "before_nmse": 0.010003941133618355,
+        "after_nmse": 0.006004099268466234
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6144712,
+        "before_nmse": 0.011626048013567924,
+        "after_nmse": 0.007008759770542383
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2308429,
+        "before_nmse": 0.0035525676794350147,
+        "after_nmse": 0.0018394015496596694
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2304886,
+        "before_nmse": 0.002618596190586686,
+        "after_nmse": 0.001350082573480904
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2300723,
+        "before_nmse": 0.01294839195907116,
+        "after_nmse": 0.006826682481914759
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3186474,
+        "before_nmse": 0.0073892525397241116,
+        "after_nmse": 0.0030184919014573097
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6152196,
+        "before_nmse": 0.006659783888608217,
+        "after_nmse": 0.003998147789388895
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6149742,
+        "before_nmse": 0.009555047377943993,
+        "after_nmse": 0.005756334401667118
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6113874,
+        "before_nmse": 0.012046069838106632,
+        "after_nmse": 0.007242262829095125
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2263845,
+        "before_nmse": 0.003604030469432473,
+        "after_nmse": 0.0019907488021999598
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2266774,
+        "before_nmse": 0.002727316692471504,
+        "after_nmse": 0.0014987281756475568
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2264462,
+        "before_nmse": 0.011810772120952606,
+        "after_nmse": 0.006622461602091789
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 2881002,
+        "before_nmse": 0.010202296078205109,
+        "after_nmse": 0.004679819568991661
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6037763,
+        "before_nmse": 0.006290013436228037,
+        "after_nmse": 0.0037826797924935818
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6028516,
+        "before_nmse": 0.008792952634394169,
+        "after_nmse": 0.0053197466768324375
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6162148,
+        "before_nmse": 0.01241638045758009,
+        "after_nmse": 0.0069772182032465935
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2249981,
+        "before_nmse": 0.00353891309350729,
+        "after_nmse": 0.0019688596948981285
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2248310,
+        "before_nmse": 0.00271016638725996,
+        "after_nmse": 0.001480989740230143
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2246215,
+        "before_nmse": 0.011628568172454834,
+        "after_nmse": 0.006551012862473726
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3312778,
+        "before_nmse": 0.008806808851659298,
+        "after_nmse": 0.0030879296828061342
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 5954272,
+        "before_nmse": 0.006081481464207172,
+        "after_nmse": 0.003619450144469738
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 5953537,
+        "before_nmse": 0.007611959241330624,
+        "after_nmse": 0.004537091124802828
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6297208,
+        "before_nmse": 0.012761145830154419,
+        "after_nmse": 0.006538671441376209
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2249060,
+        "before_nmse": 0.003376981243491173,
+        "after_nmse": 0.001823930419050157
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2240560,
+        "before_nmse": 0.0024174314457923174,
+        "after_nmse": 0.0013021721970289946
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2241447,
+        "before_nmse": 0.012459252029657364,
+        "after_nmse": 0.006852699443697929
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3260903,
+        "before_nmse": 0.007773332763463259,
+        "after_nmse": 0.002622248139232397
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 5925943,
+        "before_nmse": 0.0056860363110899925,
+        "after_nmse": 0.0033509009517729282
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 5926990,
+        "before_nmse": 0.0062500713393092155,
+        "after_nmse": 0.003675780026242137
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 6516001,
+        "before_nmse": 0.012999163940548897,
+        "after_nmse": 0.005651682615280151
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2240514,
+        "before_nmse": 0.0032416274771094322,
+        "after_nmse": 0.0017971653724089265
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2242538,
+        "before_nmse": 0.002535563427954912,
+        "after_nmse": 0.0013913876609876752
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2238721,
+        "before_nmse": 0.0106351962313056,
+        "after_nmse": 0.0059983995743095875
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3045595,
+        "before_nmse": 0.008299164474010468,
+        "after_nmse": 0.0031593015883117914
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 5884073,
+        "before_nmse": 0.003982717636972666,
+        "after_nmse": 0.0022543761879205704
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 5881838,
+        "before_nmse": 0.003952504601329565,
+        "after_nmse": 0.002235123887658119
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 7082743,
+        "before_nmse": 0.006079452112317085,
+        "after_nmse": 0.0008373401360586286
+      }
+    ],
+    [
+      {
+        "name": "q_proj",
+        "n_weights": 16777216,
+        "changed": 2328004,
+        "before_nmse": 0.0026190737262368202,
+        "after_nmse": 0.001377236214466393
+      },
+      {
+        "name": "k_proj",
+        "n_weights": 16777216,
+        "changed": 2317931,
+        "before_nmse": 0.001922493102028966,
+        "after_nmse": 0.001006072387099266
+      },
+      {
+        "name": "v_proj",
+        "n_weights": 16777216,
+        "changed": 2314425,
+        "before_nmse": 0.01089034229516983,
+        "after_nmse": 0.005849568638950586
+      },
+      {
+        "name": "o_proj",
+        "n_weights": 16777216,
+        "changed": 3186906,
+        "before_nmse": 0.005153659265488386,
+        "after_nmse": 0.001676316256634891
+      },
+      {
+        "name": "gate_proj",
+        "n_weights": 45088768,
+        "changed": 6147110,
+        "before_nmse": 0.0026286845095455647,
+        "after_nmse": 0.0013791738310828805
+      },
+      {
+        "name": "up_proj",
+        "n_weights": 45088768,
+        "changed": 6145668,
+        "before_nmse": 0.0023814074229449034,
+        "after_nmse": 0.0012488695792853832
+      },
+      {
+        "name": "down_proj",
+        "n_weights": 45088768,
+        "changed": 8308581,
+        "before_nmse": 0.005087460856884718,
+        "after_nmse": 0.0003537939046509564
+      }
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": "step9_w4a4_e2m1_32",
+  "group": "32",
+  "prefill_ms": 749.764599609375,
+  "prefill_tok_per_s": 2731.524002422896,
+  "kernels_per_forward": 1644,
+  "peak_activation_gib": 0.4493446350097656,
+  "weights_gpu_gib": 7.415558338165283,
+  "wikitext2_ppl": 8.050878320709618,
+  "c4_ppl": 10.117101988618328,
+  "description": "Linear layers on INT8 tensor cores: weights and linear inputs E2M1 (RNE), group 32 along K; other sites EPMTN T=4 (steps 1-8 kernels)"
+}

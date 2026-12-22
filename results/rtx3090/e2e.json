@@ -1,0 +1,271 @@
+{
+  "model": "LLaMA-2-7B",
+  "prompt": 2048,
+  "new_tokens": 128,
+  "batch": 1,
+  "input_sha256": "8e2fe8e70b134c1a8d429157a16f45fea03e63d75a739166de4db2170b209a47",
+  "decoding": "greedy, 1+127 steps, ignore EOS, static cache, SDPA, first WikiText-2 block, GPU-resident IDs",
+  "gpu_initial": "NVIDIA GeForce RTX 3090, 32, 1695 MHz, 111.82 W, 13178 MiB, 4 %",
+  "trials": {
+    "eager": {
+      "bf16": [
+        {
+          "wall_ms": 4894.474347122014,
+          "prefill_stream_ms": 458.7802734375,
+          "decode_stream_ms": 4435.6650390625,
+          "stream_ms": 4894.4453125,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 26.151940110844574,
+          "gpu": "NVIDIA GeForce RTX 3090, 44, 1935 MHz, 281.20 W, 15232 MiB, 73 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 4891.8358804658055,
+          "prefill_stream_ms": 459.50128173828125,
+          "decode_stream_ms": 4432.32177734375,
+          "stream_ms": 4891.82275390625,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 26.16604545363687,
+          "gpu": "NVIDIA GeForce RTX 3090, 47, 1935 MHz, 281.28 W, 15232 MiB, 68 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 4873.089377768338,
+          "prefill_stream_ms": 458.54022216796875,
+          "decode_stream_ms": 4414.53271484375,
+          "stream_ms": 4873.07275390625,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 26.26670476924813,
+          "gpu": "NVIDIA GeForce RTX 3090, 48, 1950 MHz, 285.94 W, 15232 MiB, 75 %",
+          "run": 3
+        }
+      ],
+      "ref": [
+        {
+          "wall_ms": 16313.998150639236,
+          "prefill_stream_ms": 509.9491271972656,
+          "decode_stream_ms": 15804.013671875,
+          "stream_ms": 16313.962890625,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.846022711176079,
+          "gpu": "NVIDIA GeForce RTX 3090, 52, 1785 MHz, 208.14 W, 14428 MiB, 39 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 16360.716161318123,
+          "prefill_stream_ms": 522.2969360351562,
+          "decode_stream_ms": 15838.3671875,
+          "stream_ms": 16360.6640625,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.823618400191567,
+          "gpu": "NVIDIA GeForce RTX 3090, 51, 1770 MHz, 203.88 W, 14514 MiB, 38 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 16328.17209046334,
+          "prefill_stream_ms": 516.5724487304688,
+          "decode_stream_ms": 15811.548828125,
+          "stream_ms": 16328.1220703125,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.839211841401395,
+          "gpu": "NVIDIA GeForce RTX 3090, 51, 1770 MHz, 205.02 W, 14514 MiB, 40 %",
+          "run": 3
+        }
+      ],
+      "gemm": [
+        {
+          "wall_ms": 16307.669976726174,
+          "prefill_stream_ms": 357.89129638671875,
+          "decode_stream_ms": 15949.7314453125,
+          "stream_ms": 16307.623046875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.849067351907282,
+          "gpu": "NVIDIA GeForce RTX 3090, 51, 1740 MHz, 197.49 W, 14428 MiB, 39 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 16036.193838343024,
+          "prefill_stream_ms": 364.2128601074219,
+          "decode_stream_ms": 15671.93359375,
+          "stream_ms": 16036.146484375,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.981943925743035,
+          "gpu": "NVIDIA GeForce RTX 3090, 52, 1860 MHz, 229.03 W, 14428 MiB, 39 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 16037.577175535262,
+          "prefill_stream_ms": 355.9708251953125,
+          "decode_stream_ms": 15681.5478515625,
+          "stream_ms": 16037.51953125,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 7.9812554352199365,
+          "gpu": "NVIDIA GeForce RTX 3090, 52, 1770 MHz, 207.72 W, 14514 MiB, 40 %",
+          "run": 3
+        }
+      ],
+      "both": [
+        {
+          "wall_ms": 12583.493737503886,
+          "prefill_stream_ms": 358.00250244140625,
+          "decode_stream_ms": 12225.4541015625,
+          "stream_ms": 12583.45703125,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 10.17205576369529,
+          "gpu": "NVIDIA GeForce RTX 3090, 48, 1695 MHz, 154.20 W, 14428 MiB, 22 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 12492.320336401463,
+          "prefill_stream_ms": 357.1524658203125,
+          "decode_stream_ms": 12135.126953125,
+          "stream_ms": 12492.279296875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 10.246295047927955,
+          "gpu": "NVIDIA GeForce RTX 3090, 48, 1695 MHz, 150.09 W, 14428 MiB, 18 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 12555.664685554802,
+          "prefill_stream_ms": 357.0262451171875,
+          "decode_stream_ms": 12198.595703125,
+          "stream_ms": 12555.6220703125,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 10.1946016563554,
+          "gpu": "NVIDIA GeForce RTX 3090, 48, 1695 MHz, 150.80 W, 14514 MiB, 22 %",
+          "run": 3
+        }
+      ]
+    },
+    "graph": {
+      "bf16": [
+        {
+          "wall_ms": 3539.9332335218787,
+          "prefill_stream_ms": 454.90301513671875,
+          "decode_stream_ms": 3084.989501953125,
+          "stream_ms": 3539.892333984375,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 36.15887406798711,
+          "gpu": "NVIDIA GeForce RTX 3090, 51, 1950 MHz, 322.55 W, 15232 MiB, 100 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 3548.500048927963,
+          "prefill_stream_ms": 456.064453125,
+          "decode_stream_ms": 3092.408203125,
+          "stream_ms": 3548.47265625,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 36.07157904328339,
+          "gpu": "NVIDIA GeForce RTX 3090, 53, 1920 MHz, 323.94 W, 15232 MiB, 100 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 3552.1112494170666,
+          "prefill_stream_ms": 457.9903259277344,
+          "decode_stream_ms": 3094.08349609375,
+          "stream_ms": 3552.073974609375,
+          "last_token_digest": "62e71c1dcf31fbddf2f7e1fa8e99645bdc826de770df40584f9b2a0b47dc3b49",
+          "output_tokens_s": 36.03490741485249,
+          "gpu": "NVIDIA GeForce RTX 3090, 54, 1935 MHz, 317.95 W, 15232 MiB, 78 %",
+          "run": 3
+        }
+      ],
+      "ref": [
+        {
+          "wall_ms": 6486.415583640337,
+          "prefill_stream_ms": 514.5416870117188,
+          "decode_stream_ms": 5971.80029296875,
+          "stream_ms": 6486.341796875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 19.733549037905345,
+          "gpu": "NVIDIA GeForce RTX 3090, 61, 1875 MHz, 325.54 W, 14514 MiB, 100 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 6537.224531173706,
+          "prefill_stream_ms": 532.4384765625,
+          "decode_stream_ms": 6004.73193359375,
+          "stream_ms": 6537.17041015625,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 19.58017494880486,
+          "gpu": "NVIDIA GeForce RTX 3090, 67, 1860 MHz, 342.83 W, 14514 MiB, 100 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 6528.60904019326,
+          "prefill_stream_ms": 525.73193359375,
+          "decode_stream_ms": 6002.822265625,
+          "stream_ms": 6528.55419921875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 19.606013962847275,
+          "gpu": "NVIDIA GeForce RTX 3090, 66, 1860 MHz, 344.18 W, 14514 MiB, 100 %",
+          "run": 3
+        }
+      ],
+      "gemm": [
+        {
+          "wall_ms": 6346.201308071613,
+          "prefill_stream_ms": 355.7977294921875,
+          "decode_stream_ms": 5990.3623046875,
+          "stream_ms": 6346.15966796875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 20.16954612473437,
+          "gpu": "NVIDIA GeForce RTX 3090, 64, 1875 MHz, 329.04 W, 14514 MiB, 100 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 6371.733493171632,
+          "prefill_stream_ms": 361.6039123535156,
+          "decode_stream_ms": 6010.078125,
+          "stream_ms": 6371.68212890625,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 20.08872469904355,
+          "gpu": "NVIDIA GeForce RTX 3090, 67, 1875 MHz, 335.60 W, 14514 MiB, 87 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 6367.66114179045,
+          "prefill_stream_ms": 364.16021728515625,
+          "decode_stream_ms": 6003.44482421875,
+          "stream_ms": 6367.60498046875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 20.101572170658745,
+          "gpu": "NVIDIA GeForce RTX 3090, 64, 1890 MHz, 336.23 W, 14514 MiB, 100 %",
+          "run": 3
+        }
+      ],
+      "both": [
+        {
+          "wall_ms": 2611.779283732176,
+          "prefill_stream_ms": 359.6211853027344,
+          "decode_stream_ms": 2252.092529296875,
+          "stream_ms": 2611.713623046875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 49.008735461401926,
+          "gpu": "NVIDIA GeForce RTX 3090, 69, 1890 MHz, 348.83 W, 14514 MiB, 100 %",
+          "run": 1
+        },
+        {
+          "wall_ms": 2669.0154438838363,
+          "prefill_stream_ms": 363.38800048828125,
+          "decode_stream_ms": 2305.59228515625,
+          "stream_ms": 2668.980224609375,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 47.95775921541313,
+          "gpu": "NVIDIA GeForce RTX 3090, 70, 1875 MHz, 327.26 W, 14514 MiB, 100 %",
+          "run": 2
+        },
+        {
+          "wall_ms": 2668.7993723899126,
+          "prefill_stream_ms": 365.51806640625,
+          "decode_stream_ms": 2303.22998046875,
+          "stream_ms": 2668.748046875,
+          "last_token_digest": "b0bd73e6922c0d2496dbcb99eac08eb5870090e59f6e06b1eb477d540002a5cd",
+          "output_tokens_s": 47.961641974374366,
+          "gpu": "NVIDIA GeForce RTX 3090, 69, 1890 MHz, 339.10 W, 14514 MiB, 100 %",
+          "run": 3
+        }
+      ]
+    }
+  }
+}

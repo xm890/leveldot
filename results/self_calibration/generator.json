@@ -1,0 +1,39 @@
+{
+  "model": "Llama-2-7b-hf",
+  "dtype": "bfloat16",
+  "bos": 1,
+  "eos": 2,
+  "temperature": 1.0,
+  "top_k": null,
+  "top_p": 1.0,
+  "seed_first": 20261222,
+  "batch": 8,
+  "shape": [
+    128,
+    2048
+  ],
+  "batches": [
+    "b57779b7f08bcf99e3c1cb4dd82ab4f0d9b149f63a71ac1a8611b0d41a96056d",
+    "8c2c3d01a56cf9689347b07edc1911888f9fdafbbb6a44d46ffef7ec64369dc3",
+    "dd81d37cc0431d3070f188e6ef67c29c016b64ac5c73d14261620269a0674cc7",
+    "cd4c9b515541ec9f2dc888e860c57174f2fa57d17da743d718ebc2efe1463d7e",
+    "803e7eec6501e39da70fe47a9460c0c45cddca3820062ce25c4f7e3085d3b139",
+    "d23c730216c5ac4d26da3fb2434ef5e9c632f9ce6b885fc53f8e1f26f63e3cb4",
+    "0a81f3a8387bfd3ee7269f5c7d55fc37a43c986513a4591cae089c16f7e52e74",
+    "87e44247cf86f47285337ec1db0d838898a7de49d6afe2fe0d74f8f93c02f2ee",
+    "81918bb587955411b6f7b0381e0c7b31368227f0a0a34cd80bcd93f26882bb84",
+    "4bf36a4d5748bda06a405ace2ad47c31365bf1c51f002db07e7b5e534bb81976",
+    "491cf0e17ec70997bdbe8a7aaa510948a98a8de2130418914c7261f7c96a54ea",
+    "b6e56c0dd09f5635701cc93d0a1da82a6bb7c41c5df45000b0c5fe10a797efc2",
+    "bc90ba9282b0e39b0a18e224a448a3ea1c1be40bd68ecb1666413fdeb37ed60e",
+    "3175bd9b3713bc830f6715c0cedfc2f509f271959fd28bc3968d0e0460d8a165",
+    "36a7dcd6a08d2f6abb8b31b51d030cca56693df0ab6e514ef50d5b4203bee526",
+    "af1d5a0b8c8b5970283c30272e57a7d9dd74f09969fb3b4e25b8ef7906838b49"
+  ],
+  "input_sha256": "b1368a478f80a869bddce2ec0b757e72c8764c20b0402a51c159cdc3dae0d5fd",
+  "distinct_tokens": 18283,
+  "eos_total": 228,
+  "segments": 356,
+  "unique_rows": 128,
+  "max_token_share": 0.02829742431640625
+}

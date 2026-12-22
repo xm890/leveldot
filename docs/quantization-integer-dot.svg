@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 742" width="1080" height="742" role="img" aria-labelledby="title desc"><title id="title">Framework for groupwise nonuniform W4A4 inference</title><desc id="desc">Weight and activation matrices are separately grouped along the input dimension, scaled, and encoded with the same nonuniform magnitude levels. Grouped integer matrix multiplication handles multiple input rows. A fused matrix-vector kernel handles one input row. Both paths produce a BF16 output.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#627986"/></marker></defs>
+<rect x="0" y="0" width="1080" height="742" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="28" y="44" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700" text-anchor="start" fill="#30577c">(a)</text>
+<text x="77" y="44" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700" text-anchor="start" fill="#172b3a">Groupwise nonuniform quantization</text>
+<text x="28" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#475b69">Split each row along the input dimension K into groups of 128.</text>
+<text x="1050" y="75" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#475b69">Group scale s = clipped range / 12</text>
+<rect x="279" y="96" width="442" height="260" rx="4" fill="#fff" stroke="#c6d1d8" stroke-width="1"/>
+<rect x="28" y="103" width="224" height="80" rx="4" fill="#fcf3ed" stroke="#98492f" stroke-width="1"/>
+<rect x="40" y="127" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="48" y="127" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="56" y="127" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="64" y="127" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="76" y="127" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="84" y="127" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="92" y="127" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="100" y="127" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="40" y="135" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="48" y="135" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="56" y="135" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="64" y="135" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="76" y="135" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="84" y="135" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="92" y="135" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="100" y="135" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="40" y="143" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="48" y="143" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="56" y="143" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="64" y="143" width="7" height="7" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.5"/>
+<rect x="76" y="143" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="84" y="143" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="92" y="143" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<rect x="100" y="143" width="7" height="7" rx="0" fill="#fff" stroke="#98492f" stroke-width="0.5"/>
+<text x="121" y="134" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#98492f">Weights W</text>
+<text x="121" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#172b3a">N × K</text>
+<path d="M252 143 H277" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="300" y="135" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#98492f">Encode once at model load</text>
+<text x="300" y="159" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">Group range = max |weight|</text>
+<rect x="28" y="263" width="224" height="80" rx="4" fill="#edf7f5" stroke="#176b68" stroke-width="1"/>
+<rect x="40" y="287" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="48" y="287" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="56" y="287" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="64" y="287" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="76" y="287" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="84" y="287" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="92" y="287" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="100" y="287" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="40" y="295" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="48" y="295" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="56" y="295" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="64" y="295" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="76" y="295" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="84" y="295" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="92" y="295" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="100" y="295" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="40" y="303" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="48" y="303" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="56" y="303" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="64" y="303" width="7" height="7" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.5"/>
+<rect x="76" y="303" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="84" y="303" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="92" y="303" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<rect x="100" y="303" width="7" height="7" rx="0" fill="#fff" stroke="#176b68" stroke-width="0.5"/>
+<text x="121" y="294" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#176b68">Activations A</text>
+<text x="121" y="318" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#172b3a">M × K</text>
+<path d="M252 303 H277" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="300" y="295" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#176b68">Encode on each forward pass</text>
+<text x="300" y="319" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">Group range = 0.9 × max |activation|</text>
+<rect x="291" y="181" width="418" height="80" rx="0" fill="#f3f6f8" stroke="none" stroke-width="1"/>
+<text x="302" y="203" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#172b3a">Nonuniform codebook</text>
+<text x="697" y="203" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#475b69">Round |x| / s, then restore sign</text>
+<text x="302" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#475b69">|code|</text>
+<path d="M375 224 H663" stroke="#30577c" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<circle cx="375" cy="224" r="3" fill="#30577c"/>
+<text x="375" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">0</text>
+<circle cx="399" cy="224" r="3" fill="#30577c"/>
+<text x="399" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">1</text>
+<circle cx="423" cy="224" r="3" fill="#30577c"/>
+<text x="423" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">2</text>
+<circle cx="447" cy="224" r="3" fill="#30577c"/>
+<text x="447" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">3</text>
+<circle cx="471" cy="224" r="3" fill="#30577c"/>
+<text x="471" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">4</text>
+<circle cx="519" cy="224" r="3" fill="#30577c"/>
+<text x="519" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">6</text>
+<circle cx="567" cy="224" r="3" fill="#30577c"/>
+<text x="567" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">8</text>
+<circle cx="663" cy="224" r="3" fill="#30577c"/>
+<text x="663" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#30577c">12</text>
+<path d="M721 143 H753" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M721 303 H753" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="756" y="103" width="296" height="80" rx="4" fill="#fcf3ed" stroke="#98492f" stroke-width="1"/>
+<text x="772" y="130" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#98492f">Weight codes + FP32 scales</text>
+<text x="772" y="154" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#172b3a">INT8 layout for prefill</text>
+<text x="772" y="174" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#172b3a">Packed 4-bit layout for decode</text>
+<rect x="756" y="263" width="296" height="80" rx="4" fill="#edf7f5" stroke="#176b68" stroke-width="1"/>
+<text x="772" y="294" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#176b68">Activation codes + FP32 scales</text>
+<text x="772" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#172b3a">Signed codes stored as INT8</text>
+<path d="M1052 143 H1063 V375 H824" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M906 343 V375" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<circle cx="906" cy="375" r="3" fill="#8294a0"/>
+<rect x="575" y="362" width="249" height="27" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="699" y="382" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#172b3a">Codes and scales from both paths</text>
+<path d="M575 375 H534 V399" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M27 409 H1053" stroke="#c6d1d8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="28" y="448" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700" text-anchor="start" fill="#30577c">(b)</text>
+<text x="77" y="448" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700" text-anchor="start" fill="#172b3a">Integer linear projection</text>
+<text x="1048" y="447" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#475b69">Dispatch by input row count M</text>
+<rect x="28" y="470" width="505" height="159" rx="4" fill="#fff" stroke="#c6d1d8" stroke-width="1"/>
+<rect x="29" y="471" width="503" height="38" rx="0" fill="#f1f5fa" stroke="none" stroke-width="1"/>
+<text x="42" y="496" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#30577c">Prefill  ·  grouped GEMM</text>
+<text x="520" y="495" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#475b69">Multiple input rows</text>
+<rect x="547" y="470" width="505" height="159" rx="4" fill="#fff" stroke="#c6d1d8" stroke-width="1"/>
+<rect x="548" y="471" width="503" height="38" rx="0" fill="#f1f5fa" stroke="none" stroke-width="1"/>
+<text x="561" y="496" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#30577c">Decode  ·  fused GEMV</text>
+<text x="1039" y="495" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#475b69">Single input row</text>
+<text x="45" y="542" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b3a">A codes  ×  W codesᵀ</text>
+<text x="45" y="573" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">INT8 Tensor Core dot products with INT32 accumulation.</text>
+<text x="45" y="602" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">Scale each group sum by its activation and weight scales.</text>
+<text x="564" y="542" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b3a">A vector  ×  packed Wᵀ</text>
+<text x="564" y="573" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">Unpack two weight codes per byte in registers.</text>
+<text x="564" y="602" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#172b3a">Fuse integer pair products, scaling and reduction.</text>
+<rect x="334" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="340" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="346" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="352" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="358" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="364" y="527" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="334" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="340" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="346" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="352" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="358" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="364" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="334" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="340" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="346" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="352" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="358" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="364" y="539" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<text x="381" y="539" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#475b69">×</text>
+<rect x="401" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="401" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="401" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="401" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="401" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="401" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="407" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="413" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<text x="432" y="539" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#475b69">→</text>
+<rect x="458" y="527" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="464" y="527" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="470" y="527" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="458" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="464" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="470" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="458" y="539" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="464" y="539" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="470" y="539" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="853" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="859" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="865" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="871" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="877" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<rect x="883" y="533" width="5.4" height="5.4" rx="0" fill="#edf7f5" stroke="#176b68" stroke-width="0.65"/>
+<text x="900" y="539" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#475b69">×</text>
+<rect x="920" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="517" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="920" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="523" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="920" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="529" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="920" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="535" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="920" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="541" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="920" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="926" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<rect x="932" y="547" width="5.4" height="5.4" rx="0" fill="#fcf3ed" stroke="#98492f" stroke-width="0.65"/>
+<text x="951" y="539" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#475b69">→</text>
+<rect x="977" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="983" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<rect x="989" y="533" width="5.4" height="5.4" rx="0" fill="#f1f5fa" stroke="#30577c" stroke-width="0.65"/>
+<path d="M280 629 V649 H540" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M800 629 V649 H540" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<circle cx="540" cy="649" r="3" fill="#8294a0"/>
+<path d="M540 649 V666" stroke="#8294a0" stroke-width="1.5" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="160" y="669" width="760" height="49" rx="4" fill="#f1f5fa" stroke="#aabbc9" stroke-width="1"/>
+<text x="540" y="700" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#30577c">Accumulate across groups in FP32   →   Output Y in BF16  (M × N)</text>
+</svg>

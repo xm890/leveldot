@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="576" viewBox="0 0 1160 576" role="img" aria-labelledby="t desc">
+<title id="t">GPTQ on Hadamard-rotated W4A4</title>
+<desc id="desc">Four model scores in percent. Dots are changes from Hadamard alone, with approximate paired 95 percent intervals in percentage points.</desc>
+<rect width="1160" height="576" rx="16" fill="#F3F7FB"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="26.00" y="38" fill="#132E43" font-size="24" font-weight="700" text-anchor="start">GPTQ after Hadamard rotation</text>
+<text x="1132.00" y="37" fill="#536C80" font-size="15" font-weight="500" text-anchor="end">LLaMA-2-7B   /   RTX 3090   /   E2M1   /   128 × 2,048 calibration tokens</text>
+<rect x="14" y="60" width="1132" height="440" fill="#FFFFFF" stroke="#DBE6EF" rx="10"/>
+<rect x="15" y="385" width="1130" height="45" fill="#E6F2F4"/>
+<text x="32.00" y="93" fill="#536C80" font-size="15" font-weight="600" text-anchor="start">Task</text>
+<text x="276.00" y="93" fill="#536C80" font-size="15" font-weight="700" text-anchor="end">BF16</text>
+<text x="374.00" y="93" fill="#536C80" font-size="15" font-weight="700" text-anchor="end">W4A4</text>
+<text x="478.00" y="93" fill="#536C80" font-size="15" font-weight="700" text-anchor="end">+ H</text>
+<text x="594.00" y="93" fill="#006D62" font-size="15" font-weight="700" text-anchor="end">+ H + GPTQ</text>
+<text x="690.00" y="93" fill="#536C80" font-size="15" font-weight="700" text-anchor="end">Δ pp</text>
+<text x="744.00" y="93" fill="#536C80" font-size="15" font-weight="600" text-anchor="start">GPTQ effect   /   95% interval</text>
+<path d="M30.00 111L1132.00 111" stroke="#DAE4EB" stroke-width="1" stroke-linecap="round"/>
+<path d="M750.00 112L750.00 474" stroke="#E0EAF2" stroke-width="1" stroke-linecap="round"/>
+<text x="750.00" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">-4</text>
+<path d="M823.20 112L823.20 474" stroke="#E0EAF2" stroke-width="1" stroke-linecap="round"/>
+<text x="823.20" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">-2</text>
+<path d="M896.40 112L896.40 474" stroke="#8199AC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="896.40" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">0</text>
+<path d="M969.60 112L969.60 474" stroke="#E0EAF2" stroke-width="1" stroke-linecap="round"/>
+<text x="969.60" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">2</text>
+<path d="M1042.80 112L1042.80 474" stroke="#E0EAF2" stroke-width="1" stroke-linecap="round"/>
+<text x="1042.80" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">4</text>
+<path d="M1116.00 112L1116.00 474" stroke="#E0EAF2" stroke-width="1" stroke-linecap="round"/>
+<text x="1116.00" y="491" fill="#536C80" font-size="13" font-weight="500" text-anchor="middle">6</text>
+<text x="32.00" y="143" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">PIQA</text>
+<text x="276.00" y="143" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">77.97%</text>
+<text x="374.00" y="143" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">77.09%</text>
+<text x="478.00" y="143" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">76.77%</text>
+<text x="594.00" y="143" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">77.53%</text>
+<text x="690.00" y="143" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+0.76</text>
+<path d="M882.98 137L965.57 137" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M882.98 133L882.98 141" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M965.57 133L965.57 141" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="924.28" cy="137" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="188" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">ARC-Easy</text>
+<text x="276.00" y="188" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">76.30%</text>
+<text x="374.00" y="188" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">74.12%</text>
+<text x="478.00" y="188" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">72.35%</text>
+<text x="594.00" y="188" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">73.91%</text>
+<text x="690.00" y="188" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+1.56</text>
+<path d="M911.07 182L995.72 182" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M911.07 178L911.07 186" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M995.72 178L995.72 186" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="953.39" cy="182" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="233" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">ARC-Challenge</text>
+<text x="276.00" y="233" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">43.26%</text>
+<text x="374.00" y="233" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">39.68%</text>
+<text x="478.00" y="233" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">39.68%</text>
+<text x="594.00" y="233" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">38.99%</text>
+<text x="690.00" y="233" fill="#AE412F" font-size="17" font-weight="700" text-anchor="end">-0.68</text>
+<path d="M804.35 227L938.48 227" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<path d="M804.35 223L804.35 231" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<path d="M938.48 223L938.48 231" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<circle cx="871.42" cy="227" r="5.5" fill="#AE412F" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="278" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">WinoGrande</text>
+<text x="276.00" y="278" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">68.98%</text>
+<text x="374.00" y="278" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">66.46%</text>
+<text x="478.00" y="278" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">66.38%</text>
+<text x="594.00" y="278" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">66.22%</text>
+<text x="690.00" y="278" fill="#AE412F" font-size="17" font-weight="700" text-anchor="end">-0.16</text>
+<path d="M803.61 272L977.64 272" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<path d="M803.61 268L803.61 276" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<path d="M977.64 268L977.64 276" stroke="#AE412F" stroke-width="2" stroke-linecap="round"/>
+<circle cx="890.62" cy="272" r="5.5" fill="#AE412F" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="323" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">HellaSwag</text>
+<text x="276.00" y="323" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">57.20%</text>
+<text x="374.00" y="323" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">53.81%</text>
+<text x="478.00" y="323" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">54.46%</text>
+<text x="594.00" y="323" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">54.95%</text>
+<text x="690.00" y="323" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+0.49</text>
+<path d="M900.58 317L927.94 317" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M900.58 313L900.58 321" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M927.94 313L927.94 321" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="914.26" cy="317" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="368" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">MMLU</text>
+<text x="276.00" y="368" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">40.72%</text>
+<text x="374.00" y="368" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">32.21%</text>
+<text x="478.00" y="368" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">33.65%</text>
+<text x="594.00" y="368" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">36.18%</text>
+<text x="690.00" y="368" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+2.53</text>
+<path d="M956.98 362L1020.88 362" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M956.98 358L956.98 366" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M1020.88 358L1020.88 366" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="988.93" cy="362" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<text x="32.00" y="413" fill="#132E43" font-size="17" font-weight="700" text-anchor="start">MC-6 mean</text>
+<text x="276.00" y="413" fill="#132E43" font-size="17" font-weight="700" text-anchor="end">60.74%</text>
+<text x="374.00" y="413" fill="#132E43" font-size="17" font-weight="700" text-anchor="end">57.23%</text>
+<text x="478.00" y="413" fill="#132E43" font-size="17" font-weight="700" text-anchor="end">57.21%</text>
+<text x="594.00" y="413" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">57.96%</text>
+<text x="690.00" y="413" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+0.75</text>
+<path d="M902.23 407L945.40 407" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M902.23 403L902.23 411" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M945.40 403L945.40 411" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="923.82" cy="407" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<path d="M34.00 431L700.00 431" stroke="#DAE4EB" stroke-width="1" stroke-linecap="round"/>
+<text x="32.00" y="458" fill="#132E43" font-size="17" font-weight="500" text-anchor="start">GSM8K</text>
+<text x="276.00" y="458" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">15.62%</text>
+<text x="374.00" y="458" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">7.73%</text>
+<text x="478.00" y="458" fill="#132E43" font-size="17" font-weight="500" text-anchor="end">8.72%</text>
+<text x="594.00" y="458" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">12.21%</text>
+<text x="690.00" y="458" fill="#006D62" font-size="17" font-weight="700" text-anchor="end">+3.49</text>
+<path d="M957.76 452L1090.32 452" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M957.76 448L957.76 456" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<path d="M1090.32 448L1090.32 456" stroke="#006D62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1024.04" cy="452" r="5.5" fill="#006D62" stroke="white" stroke-width="1.5"/>
+<text x="26.00" y="531" fill="#536C80" font-size="15" font-weight="500" text-anchor="start">H = signed block Hadamard rotation (256).    Δ = score with GPTQ minus score with H alone, in percentage points.</text>
+<text x="26.00" y="555" fill="#536C80" font-size="15" font-weight="500" text-anchor="start">MC-6 averages six zero-shot accuracies equally. GSM8K uses four-shot strict match and is reported separately.</text>
+</g></svg>

@@ -1,0 +1,10 @@
+Device NVIDIA GeForce RTX 3090
+M=1 N=37 K=384 cosine=0.9999970 graph=exact
+M=137 N=37 K=384 cosine=0.9999952 graph=exact
+M=1 N=4096 K=4096 cosine=0.9999962 graph=exact
+M=2048 N=4096 K=4096 cosine=0.9999943 graph=exact
+bf16 32 + 1 token check passed
+ref 32 + 1 token check passed
+gemm 32 + 1 token check passed
+opt 32 + 1 token check passed
+PASS

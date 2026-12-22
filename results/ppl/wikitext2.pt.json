@@ -1,0 +1,15 @@
+{
+  "model": "7b",
+  "dataset": "wikitext2",
+  "shape": [
+    166,
+    2048
+  ],
+  "token_sha256": "65edb8ed86ac640fc52b4684ac0e8082d7ac5042b30b9d262847c6b4ced7f69d",
+  "source_sha256": {
+    "test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "selection": null,
+  "use_fast": true,
+  "seed": null
+}

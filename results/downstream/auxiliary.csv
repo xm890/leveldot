@@ -1,0 +1,7 @@
+task,metric,n,bf16_correct,w4a4_correct,bf16_pct,w4a4_pct,delta_pp,bf16_only,w4a4_only
+PIQA,acc_norm,1838,1451,1425,78.9445,77.5299,-1.4146,77,51
+ARC-Easy,acc_norm,2376,1773,1677,74.6212,70.5808,-4.0404,154,58
+ARC-Challenge,acc_norm,1172,539,501,45.9898,42.7474,-3.2423,83,45
+HellaSwag,acc_norm,10042,7625,7282,75.9311,72.5154,-3.4157,497,154
+GSM8K,flexible_match,1319,206,103,15.6179,7.8089,-7.8089,143,40
+GSM8K,format_match,1319,1273,1233,96.5125,93.4799,-3.0326,72,32
