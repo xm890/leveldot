@@ -1,4 +1,4 @@
-# Nonuniform Quantization for Integer Inference
+# LevelDot — Nonuniform Quantization for Integer Inference
 
 We found a bottleneck when running LLaMA-2-7B with 4-bit weights and activations on a single **RTX 3090 (24 GB)**. When we unpacked W4A4 values into BF16 tensors before each multiplication, decode throughput fell from **46.79 tokens/s** for the BF16 baseline to **22.79 tokens/s**. The nonuniform codes reduced the size of the packed weights, but the kernel still had to write and reread the expanded operands.
 
