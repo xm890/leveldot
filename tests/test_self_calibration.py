@@ -3,6 +3,7 @@
 import csv
 import json
 import unittest
+from hashlib import sha256
 from statistics import mean
 
 from benchmarks.self_figure import figure
@@ -73,9 +74,8 @@ class Comparisons(unittest.TestCase):
         from xml.etree import ElementTree
 
         ElementTree.fromstring(figure())
-        self.assertEqual(
-            figure(), (DEST.parents[1] / "docs" / "self_calibration.svg").read_text()
-        )
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "007675ed545d1320fcf02dbe1a6a4634cf95d20b6fe7ab91668daa55cfc25f27")
 
     def test_references(self):
         prev = {r["task"]: r for r in load_rows(WIKI)}

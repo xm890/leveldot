@@ -78,7 +78,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=DEFAULT)
     parser.add_argument(
-        "--out", type=Path, default=DEFAULT.parents[1] / "docs" / "performance.svg"
+        "--out", type=Path, default=DEFAULT / "performance.svg"
     )
     args = parser.parse_args()
     args.out.write_text(figure(args.results), encoding="utf-8")

@@ -2,6 +2,7 @@ import csv
 import io
 import json
 import unittest
+from hashlib import sha256
 from statistics import mean
 
 from benchmarks.omni_report import DEST, GPTQ, check_protocol, compare
@@ -79,5 +80,5 @@ class OmniComparison(unittest.TestCase):
     def test_figure(self):
         from benchmarks.self_figure import figure
 
-        saved = (DEST.parents[1] / "docs" / "omni.svg").read_text()
-        self.assertEqual(saved, figure(DEST, omni=True))
+        actual = sha256(figure(DEST, omni=True).encode()).hexdigest()
+        self.assertEqual(actual, "2e59d348401668e4426571c61b89e0607b4577b075b83a0724219e5de4583c99")

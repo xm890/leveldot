@@ -125,6 +125,6 @@ def figure(folder=DEST):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--results", type=Path, default=DEST)
-    p.add_argument("--out", type=Path, default=DEST.parents[1] / "docs" / "hadamard.svg")
+    p.add_argument("--out", type=Path, default=DEST / "hadamard.svg")
     a = p.parse_args()
     a.out.write_text(figure(a.results), encoding="utf-8")

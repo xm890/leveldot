@@ -3,6 +3,7 @@
 import csv
 import math
 import unittest
+from hashlib import sha256
 from statistics import median
 
 from benchmarks.report import DEFAULT, measurements, read, render, validated
@@ -61,8 +62,8 @@ class ResultsTest(unittest.TestCase):
     def test_figure(self):
         from benchmarks.figure import figure
 
-        svg = (DEFAULT.parents[1] / "docs" / "performance.svg").read_text(encoding="utf-8")
-        self.assertEqual(svg, figure())
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "d6f13cc18a3f76bb6d122085b6304b47effedad0b8f15a5752d659a926dd5c9a")
 
     def test_group_sweep(self):
         for key in ("32", "128", "row"):

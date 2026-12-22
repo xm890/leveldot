@@ -1,4 +1,4 @@
-"""Block reconstruction for rotated E2M1 W4A4. See docs/omni.md."""
+"""Block reconstruction for rotated E2M1 W4A4."""
 
 import argparse
 import hashlib

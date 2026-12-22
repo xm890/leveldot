@@ -133,6 +133,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     directory = DEST.parent / "omni" if args.omni else DEST
     filename = "omni.svg" if args.omni else "self_calibration.svg"
-    (DEST.parents[1] / "docs" / filename).write_text(
+    (directory / filename).write_text(
         figure(directory, omni=args.omni), encoding="utf8"
     )

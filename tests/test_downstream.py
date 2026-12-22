@@ -3,6 +3,7 @@
 import json
 import tempfile
 import unittest
+from hashlib import sha256
 from pathlib import Path
 
 from benchmarks.downstream_report import DEFAULT, compact, read_run, summarize, unpack
@@ -36,10 +37,8 @@ class PairedResults(unittest.TestCase):
                     self.assertLessEqual(r[j], r[j + 4])
 
     def test_figure(self):
-        self.assertEqual(
-            figure(),
-            (DEFAULT.parents[1] / "docs" / "downstream.svg").read_text(encoding="utf8"),
-        )
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "f5d47a2a84b2eb95419bfb8e43714f1f0017a7f7ab986b8cb33ea929582207fd")
 
     def test_input_mismatch(self):
         with tempfile.TemporaryDirectory() as temp:

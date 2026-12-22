@@ -3,6 +3,7 @@
 import csv
 import json
 import unittest
+from hashlib import sha256
 from statistics import mean
 from xml.etree import ElementTree
 
@@ -91,9 +92,8 @@ class MatchedTasks(unittest.TestCase):
         self.assertEqual(len(self.new), 32056)
         for name, text in tables(self.base, self.rotation, self.new).items():
             self.assertEqual((DEST / name).read_text(encoding="utf-8"), text)
-        self.assertEqual(
-            figure(), (DEST.parents[1] / "docs" / "gptq.svg").read_text(encoding="utf-8")
-        )
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "0613792dedb1b152bac22dceb158e020cb0451ceddbfcf968a8e35f35dc371a9")
         ElementTree.fromstring(figure())
 
     def test_reject_wrong_prompt(self):

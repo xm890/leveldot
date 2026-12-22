@@ -3,6 +3,7 @@
 import csv
 import json
 import unittest
+from hashlib import sha256
 
 from benchmarks.rotation_figure import figure
 from benchmarks.rotation_report import (
@@ -50,9 +51,8 @@ class Rotation(unittest.TestCase):
         self.assertEqual(len(self.rot), 32056)
         for name, text in tables(self.base, self.single, self.rot).items():
             self.assertEqual(text, (DEST / name).read_text(encoding="utf-8"))
-        self.assertEqual(
-            figure(), (DEST.parents[1] / "docs" / "hadamard.svg").read_text(encoding="utf-8")
-        )
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "2635eb14a1081993102b42c9e2a271f0d9c116192d5a5e28acb0d1d6420e7557")
 
     def test_against_old_report(self):
         with (ABLATION / "scores.csv").open() as f:

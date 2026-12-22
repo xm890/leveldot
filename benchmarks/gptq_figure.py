@@ -107,4 +107,4 @@ def figure(folder=DEST):
 
 
 if __name__ == "__main__":
-    (DEST.parents[1] / "docs" / "gptq.svg").write_text(figure(), encoding="utf8")
+    (DEST / "gptq.svg").write_text(figure(), encoding="utf8")

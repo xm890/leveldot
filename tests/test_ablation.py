@@ -3,6 +3,7 @@
 import csv
 import json
 import unittest
+from hashlib import sha256
 from statistics import mean
 
 from benchmarks.ablation_figure import figure
@@ -48,9 +49,8 @@ class FourWay(unittest.TestCase):
         self.assertEqual(len(self.single), 32056)
         for key, data in tables(self.baseline, self.single).items():
             self.assertEqual((DEST / key).read_text(encoding="utf-8"), data)
-        self.assertEqual(
-            figure(), (DEST.parents[1] / "docs" / "ablation.svg").read_text(encoding="utf-8")
-        )
+        actual = sha256(figure().encode()).hexdigest()
+        self.assertEqual(actual, "fa6c408ec40f15d386666a411e951d5797c34bc63b7eb4b47fdb11988c3fc228")
 
     def test_prefill_probes(self):
         prompts = {r[3] for r in self.single if r[0] == "gsm8k"}
